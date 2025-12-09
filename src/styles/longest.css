@@ -1,0 +1,43 @@
+.wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px;
+    gap: 1rem;
+}
+
+.title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.input {
+    outline: none;
+    border: 1px solid gray;
+    border-radius: 2rem;
+    padding: 16px;
+    width: 350px;
+    margin-right: 10px;
+}
+
+.btn {
+    padding: 8px 12px;
+    cursor: pointer;
+    border: 1px solid gray;
+    border-radius: 0.8rem;
+    background-color: white;
+    width: 150px;
+}
+
+
+.btn:hover {
+    background-color: #007bff;; 
+    border-color: black;     
+}
+
+.output {
+    margin-top: 15px;
+    font-size: 16px;
+}
